@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web para registrar empleados</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="site-header">
+        <p>Estudiante: Giancarlo Ortega Bonilla | Carné: 1230222</p>
+    </header>
+
+    <div class="container">
+        <h2>Registro de Empleados</h2>
+        
+        <form id="registroForm">
+            <div class="form-group">
+                <label for="nit">Su NIT:</label>
+                <input type="text" id="nit" placeholder="Ej. 1230222-4" required>
+            </div>
+            <div class="form-group">
+                <label for="nombre">Su nombre:</label>
+                <input type="text" id="nombre" placeholder="Ej. Giancarlo" required>
+            </div>
+            <div class="form-group">
+                <label for="apellido">Su apellido:</label>
+                <input type="text" id="apellido" placeholder="Ej. Ortega" required>
+            </div>
+            <div class="form-group">
+                <label for="fechaNacimiento">Su fecha de Nacimiento:</label>
+                <input type="date" id="fechaNacimiento" required>
+            </div>
+            <button type="submit" id="btnAgregar">Agregar un empleado</button>
+        </form>
+
+        <h3>Lista de Empleados agregados al sistema:</h3>
+        <ul id="listaEmpleados"></ul>
+    </div>
+    
+    <footer class="site-footer">
+        <p>Parcial 1 progra web</p>
+    </footer>
+    
+    <script src="app.js"></script> 
+</body>
+</html>
